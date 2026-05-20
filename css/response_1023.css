@@ -1,0 +1,961 @@
+@media print,
+(max-width: 1023px)
+{
+    /*--------------
+        Fancybox
+    --------------*/
+    .fancybox__container
+    {
+        --f-close-button-width: 52px;
+        --f-close-button-height: 52px;
+        --f-close-button-svg-width: 28px;
+        --f-close-button-svg-height: 28px;
+    }
+
+
+
+    /*------------
+        Header
+    ------------*/
+    header
+    {
+        display: none;
+    }
+
+
+
+    /*-----------------
+        Mob. header
+    -----------------*/
+    .mob_header
+    {
+        display: block;
+    }
+
+
+
+    /*---------------
+        Page head
+    ---------------*/
+    .page_head
+    {
+        padding-top: var(--inner_gap);
+
+        border-top: 1px solid #d9d9d9;
+    }
+
+
+
+    /*-------------------
+        First section
+    -------------------*/
+    .first_section
+    {
+        .data
+        {
+            min-height: 0;
+            padding-block: var(--block_padding_xl) 80px;
+
+
+            .title
+            {
+                width: 100%;
+            }
+
+
+            .desc
+            {
+                width: 412px;
+            }
+
+
+            .form
+            {
+                width: 100%;
+            }
+
+
+            .location
+            {
+                display: none;
+            }
+
+
+            .bg
+            {
+                right: 0;
+
+                transform: translateX(33.333%);
+            }
+
+
+            .image
+            {
+                display: none;
+            }
+        }
+
+
+        .benefits
+        {
+            padding-inline: 0;
+
+
+            .grid_row
+            {
+                display: grid;
+                overflow: auto;
+
+                width: calc(100% + var(--cont_padding_double));
+                margin-block: 0;
+                margin-inline: calc(var(--cont_padding) * -1);
+                padding-inline: var(--cont_padding_double);
+
+                gap: var(--inner_gap_s);
+                grid-auto-flow: column;
+                grid-auto-columns: max-content;
+                scroll-padding: 0 var(--cont_padding_double);
+                scroll-snap-type: x mandatory;
+                scrollbar-color: transparent transparent;
+                scrollbar-width: thin;
+
+
+                &::-webkit-scrollbar
+                {
+                    display: none;
+
+                    width: 0;
+                    height: 0;
+
+                    background-color: transparent;
+                }
+
+
+                &::-webkit-scrollbar-thumb
+                {
+                    background-color: transparent;
+                }
+
+
+                & > *
+                {
+                    width: 168px;
+                    margin: 0;
+
+                    scroll-snap-align: start;
+                }
+            }
+
+
+            .item
+            {
+                padding: var(--inner_gap);
+            }
+        }
+    }
+
+
+
+    /*-----------
+        Steps
+    -----------*/
+    .steps
+    {
+        .grid_row
+        {
+            display: grid;
+            overflow: auto;
+
+            width: calc(100% + var(--cont_padding_double));
+            margin-block: 0;
+            margin-inline: calc(var(--cont_padding) * -1);
+            padding-inline: var(--cont_padding);
+
+            gap: var(--inner_gap_s);
+            grid-auto-flow: column;
+            grid-auto-columns: max-content;
+            scroll-padding: 0 var(--cont_padding);
+            scroll-snap-type: x mandatory;
+            scrollbar-color: transparent transparent;
+            scrollbar-width: thin;
+
+
+            &::-webkit-scrollbar
+            {
+                display: none;
+
+                width: 0;
+                height: 0;
+
+                background-color: transparent;
+            }
+
+
+            &::-webkit-scrollbar-thumb
+            {
+                background-color: transparent;
+            }
+
+
+            & > *
+            {
+                width: 200px;
+                margin: 0;
+
+                scroll-snap-align: start;
+            }
+        }
+    }
+
+
+
+    /*----------------
+        Price list
+    ----------------*/
+    .price_list
+    {
+        .tabs
+        {
+            display: grid;
+            overflow: auto;
+
+            width: calc(100% + var(--cont_padding_double));
+            margin-block: 0 var(--inner_gap_l);
+            margin-inline: calc(var(--cont_padding) * -1);
+            padding-inline: var(--cont_padding);
+
+            gap: var(--inner_gap_s);
+            grid-auto-flow: column;
+            grid-auto-columns: max-content;
+            scroll-padding: 0 var(--cont_padding);
+            scroll-snap-type: x mandatory;
+            scrollbar-color: transparent transparent;
+            scrollbar-width: thin;
+
+
+            &::-webkit-scrollbar
+            {
+                display: none;
+
+                width: 0;
+                height: 0;
+
+                background-color: transparent;
+            }
+
+
+            &::-webkit-scrollbar-thumb
+            {
+                background-color: transparent;
+            }
+
+
+            & > *
+            {
+                margin: 0;
+
+                scroll-snap-align: start;
+            }
+        }
+
+
+        .item
+        {
+            .name
+            {
+                width: 200px;
+            }
+
+
+            .desc
+            {
+                width: calc(100% - 432px);
+            }
+
+
+            .price
+            {
+                width: 132px;
+            }
+        }
+
+
+        .bottom
+        {
+            padding-block: var(--inner_gap);
+            padding-inline: var(--inner_gap_l);
+
+
+            .icon
+            {
+                width: 52px;
+            }
+
+
+            .info
+            {
+                width: calc(100% - 340px);
+            }
+
+
+            .title
+            {
+                font-size: 18px;
+            }
+
+
+            .desc
+            {
+                font-size: var(--font_size_s);
+            }
+
+
+            .btn
+            {
+                width: 240px;
+                height: 52px;
+            }
+        }
+    }
+
+
+
+    /*--------------
+        Services
+    --------------*/
+    .services
+    {
+        .write_to_us
+        {
+            font-size: 20px;
+        }
+    }
+
+
+
+    /*---------
+        FAQ
+    ---------*/
+    .FAQ
+    {
+        .header
+        {
+            .block_head
+            {
+                .title
+                {
+                    br
+                    {
+                        display: none;
+                    }
+                }
+            }
+
+
+            .write_to_us
+            {
+                font-size: 20px;
+            }
+        }
+
+
+        .grid_row
+        {
+            --items_per_line: 1;
+        }
+    }
+
+
+
+    /*------------------
+        Service head
+    ------------------*/
+    .service_head
+    {
+        .data
+        {
+            min-height: 0;
+            padding-block: var(--block_padding_xl) 390px;
+
+
+            .title
+            {
+                width: 100%;
+            }
+
+
+            .desc
+            {
+                width: 100%;
+            }
+
+
+            .form
+            {
+                width: 100%;
+            }
+
+
+            .price
+            {
+                right: auto;
+                left: 50%;
+
+                transform: translateX(-50%);
+            }
+
+
+            .image
+            {
+                right: 0;
+
+                width: 100%;
+                height: 330px;
+
+
+                &:before
+                {
+                    display: none;
+                }
+            }
+        }
+
+
+        .places
+        {
+            margin-top: -48px;
+            padding-inline: 0;
+
+
+            .title
+            {
+                display: none;
+            }
+
+
+            .grid_row
+            {
+                display: grid;
+                overflow: auto;
+
+                width: calc(100% + var(--cont_padding_double));
+                margin-block: 0;
+                margin-inline: calc(var(--cont_padding) * -1);
+                padding-inline: var(--cont_padding_double);
+
+                gap: var(--inner_gap_s);
+                grid-auto-flow: column;
+                grid-auto-columns: max-content;
+                scroll-padding: 0 var(--cont_padding_double);
+                scroll-snap-type: x mandatory;
+                scrollbar-color: transparent transparent;
+                scrollbar-width: thin;
+
+
+                &::-webkit-scrollbar
+                {
+                    display: none;
+
+                    width: 0;
+                    height: 0;
+
+                    background-color: transparent;
+                }
+
+
+                &::-webkit-scrollbar-thumb
+                {
+                    background-color: transparent;
+                }
+
+
+                & > *
+                {
+                    width: 168px;
+                    margin: 0;
+
+                    scroll-snap-align: start;
+                }
+            }
+
+
+            .item
+            {
+                padding: var(--inner_gap);
+            }
+        }
+    }
+
+
+
+    /*------------------
+        Service desc
+    ------------------*/
+    .service_desc
+    {
+        .text_block
+        {
+            width: calc(100% - 240px);
+        }
+
+
+        .image
+        {
+            transform: translate(45%, -50%);
+        }
+    }
+
+
+
+    /*---------------------
+        Service actions
+    ---------------------*/
+    .service_actions
+    {
+        .exp
+        {
+            font-size: var(--font_size);
+        }
+    }
+
+
+
+    /*----------------
+        Advantages
+    ----------------*/
+    .advantages
+    {
+        .item
+        {
+            .icon
+            {
+                width: 48px;
+
+
+                img
+                {
+                    width: 20px;
+                }
+            }
+        }
+    }
+
+
+
+    /*---------------
+        Vacancies
+    ---------------*/
+    .vacancies
+    {
+        .grid_row
+        {
+            --items_per_line: 1;
+        }
+    }
+
+
+
+    /*-----------
+        Cases
+    -----------*/
+    .cases
+    {
+        .grid_row
+        {
+            --items_per_line: 1;
+        }
+
+
+        .swiper.main
+        {
+            &:not(.swiper-initialized)
+            {
+                .swiper-wrapper.main
+                {
+                    gap: var(--spaceBetween-0);
+                }
+
+
+                .swiper-slide.main
+                {
+                    width: 480px;
+                }
+            }
+
+
+            .swiper-slide.main
+            {
+                visibility: visible;
+
+                width: 480px;
+
+                pointer-events: auto;
+
+                opacity: 1;
+            }
+        }
+
+
+        .case
+        {
+            .info
+            {
+                .name
+                {
+                    br
+                    {
+                        display: none;
+                    }
+                }
+            }
+        }
+    }
+
+
+
+    /*-------------------
+        Contacts info
+    -------------------*/
+    .contacts_info
+    {
+        .grid_row
+        {
+            --items_per_line: 1;
+        }
+
+
+        .form
+        {
+            .desc
+            {
+                margin-bottom: var(--inner_gap_l);
+            }
+        }
+
+
+        .map
+        {
+            height: 450px;
+        }
+    }
+
+
+
+    /*-----------------------
+        Legal information
+    -----------------------*/
+    .legal_information
+    {
+        .items
+        {
+            width: 100%;
+        }
+    }
+
+
+
+    /*----------------
+        About info
+    ----------------*/
+    .about_info
+    {
+        .title
+        {
+            .bg
+            {
+                width: 680px;
+                margin-left: 0;
+            }
+        }
+
+
+        .text_block
+        {
+            width: 100%;
+
+            transform: none;
+            text-align: center;
+        }
+
+
+        .stats
+        {
+            .grid_row
+            {
+                --items_per_line: 2;
+            }
+
+
+            .bg
+            {
+                display: none;
+            }
+        }
+    }
+
+
+
+    /*------------
+        Why we
+    ------------*/
+    .why_we
+    {
+        .item
+        {
+            .icon
+            {
+                height: 80px;
+            }
+        }
+
+
+        .bottom
+        {
+            .they
+            {
+                width: 100%;
+
+
+                .items
+                {
+                    gap: var(--inner_gap_xs);
+                }
+
+
+                .result
+                {
+                    margin-top: var(--inner_gap_xxs);
+
+
+                    .icon
+                    {
+                        img
+                        {
+                            height: 48px;
+                        }
+                    }
+                }
+            }
+
+
+            .info
+            {
+                width: 100%;
+                margin-top: var(--block_padding);
+
+
+                .desc
+                {
+                    font-size: var(--font_size);
+                }
+
+
+                .logo
+                {
+                    img
+                    {
+                        height: 80px;
+                    }
+                }
+            }
+        }
+    }
+
+
+
+    /*----------------
+        Boss quote
+    ----------------*/
+    .boss_quote
+    {
+        .quote
+        {
+            margin-left: 0;
+
+            gap: var(--inner_gap_l);
+
+
+            &:before
+            {
+                display: none;
+            }
+
+
+            &:after
+            {
+                top: var(--inner_gap_xs);
+
+                width: 48px;
+                height: 68px;
+            }
+
+
+            .author
+            {
+                font-size: var(--font_size);
+            }
+        }
+    }
+
+
+
+    /*-------------------
+        Who will work
+    -------------------*/
+    .who_will_work
+    {
+        .block_head
+        {
+            .desc
+            {
+                width: 100%;
+            }
+        }
+
+
+        .swiper
+        {
+            width: calc(100% - 60px);
+        }
+    }
+
+
+
+    /*--------------
+        About us
+    --------------*/
+    .about_us
+    {
+        .cont
+        {
+            & > .grid_row
+            {
+                --items_per_line: 1;
+                --gap_y: var(--outside_gap);
+            }
+        }
+    }
+
+
+
+    /*-------------
+        Reviews
+    -------------*/
+    .reviews
+    {
+        .head
+        {
+            .ratings
+            {
+                .item
+                {
+                    width: 220px;
+
+
+                    .logo
+                    {
+                        width: 52px;
+                    }
+
+
+                    .name
+                    {
+                        font-size: var(--font_size);
+                    }
+
+
+                    .val
+                    {
+                        font-size: 28px;
+                    }
+                }
+            }
+
+
+            .desc
+            {
+                width: 224px;
+
+                font-size: var(--font_size);
+            }
+        }
+
+
+        .review
+        {
+            .top
+            {
+                .logo
+                {
+                    width: 48px;
+
+
+                    & + *
+                    {
+                        width: calc(100% - 48px - var(--inner_gap_s));
+                    }
+                }
+            }
+        }
+    }
+
+
+
+    /*------------
+        Footer
+    ------------*/
+    footer
+    {
+        .cont
+        {
+            column-gap: var(--inner_gap_l);
+        }
+
+
+        .data
+        {
+            gap: var(--inner_gap_l);
+        }
+
+
+        .col
+        {
+            min-width: 0;
+        }
+
+
+        .creator
+        {
+            a
+            {
+                padding-inline: var(--inner_gap_xs);
+            }
+        }
+
+
+        .menu
+        {
+            min-width: 0;
+
+
+            a
+            {
+                font-size: 16px;
+            }
+        }
+
+
+        .sub_links
+        {
+            width: calc(50% - var(--inner_gap_l) / 2);
+
+            gap: var(--inner_gap_l);
+
+
+            .section
+            {
+                width: calc(50% - var(--inner_gap_l) / 2);
+            }
+        }
+    }
+}

@@ -1,0 +1,1387 @@
+@media print,
+(max-width: 1279px)
+{
+    /*-------------------
+        Global styles
+    -------------------*/
+    :root
+    {
+        --custom_scroll_width: 5px;
+        --custom_scroll_height: 5px;
+        --font_size_l: 16px;
+        --font_size: 14px;
+        --font_size_s: 12px;
+        --font_size_title_xl: 52px;
+        --font_size_title_l: 44px;
+        --font_size_title: 36px;
+        --font_size_title_s: 28px;
+        --block_head_offset_l: 32px;
+        --block_head_offset: 24px;
+        --block_padding_xl: 36px;
+        --block_padding_l: 32px;
+        --block_padding: 28px;
+        --block_padding_s: 24px;
+        --outside_gap: 80px;
+        --outside_gap_s: 68px;
+        --outside_gap_xs: 60px;
+        --border_radius_xl: 24px;
+    }
+
+
+
+    /*---------------
+        Accordion
+    ---------------*/
+    .accordion_item
+    {
+        .head
+        {
+            .title
+            {
+                font-size: 22px;
+            }
+        }
+    }
+
+
+
+    /*------------
+        Header
+    ------------*/
+    header
+    {
+        .top
+        {
+            padding-block: 0 var(--inner_gap_xs);
+        }
+
+
+        .middle
+        {
+            padding-block: var(--inner_gap_xs);
+        }
+
+
+        .bottom
+        {
+            padding-block: var(--inner_gap_xs) 0;
+        }
+
+
+        .logo
+        {
+            img
+            {
+                width: 104px;
+                height: 140px;
+            }
+        }
+
+
+        .data
+        {
+            width: calc(100% - 104px - var(--inner_gap_l));
+        }
+
+
+        .city
+        {
+            font-size: var(--font_size);
+        }
+
+
+        .order_btn
+        {
+            font-size: var(--font_size);
+        }
+
+
+        .menu
+        {
+            .item
+            {
+                a
+                {
+                    font-size: var(--font_size);
+                }
+            }
+        }
+    }
+
+
+
+    /*---------------
+        Page head
+    ---------------*/
+    .page_head
+    {
+        padding-top: 0;
+
+
+        .breadcrumbs
+        {
+            gap: var(--inner_gap_xs);
+        }
+    }
+
+
+
+    /*------------------
+        Form elements
+    ------------------*/
+    .form
+    {
+        --form_input_height: 60px;
+
+
+        .submit_btn
+        {
+            height: 68px;
+            padding-inline: var(--inner_gap_xl);
+        }
+    }
+
+
+
+    /*----------------
+        Typography
+    ----------------*/
+    .text_block
+    {
+        h4
+        {
+            font-size: 22px;
+        }
+
+
+        .tooltip
+        {
+            .text
+            {
+                width: 340px;
+            }
+        }
+
+
+        .table_wrap
+        {
+            overflow-x: auto;
+            overflow-y: hidden;
+
+            width: calc(100% + var(--cont_padding_double));
+            max-width: calc(100% + var(--cont_padding_double));
+            margin-inline: calc(var(--cont_padding) * -1);
+            padding-inline: var(--cont_padding);
+        }
+
+
+        table
+        {
+            width: 900px;
+
+
+            td
+            {
+                padding: var(--inner_gap_xs);
+            }
+        }
+    }
+
+
+
+    /*-------------------
+        First section
+    -------------------*/
+    .first_section
+    {
+        .data
+        {
+            min-height: 500px;
+            padding-block: var(--block_padding_l) 80px;
+
+
+            .cont
+            {
+                gap: var(--inner_gap_l);
+            }
+
+
+            .title
+            {
+                width: 588px;
+            }
+
+
+            .desc
+            {
+                width: 412px;
+
+
+                br
+                {
+                    display: none;
+                }
+            }
+
+
+            .form
+            {
+                width: 580px;
+
+                --form_input_height: 56px;
+
+
+                .line
+                {
+                    width: calc(100% - 220px - var(--inner_gap_s));
+
+
+                    .icon
+                    {
+                        left: 4px;
+
+                        width: 48px;
+                        height: 48px;
+                    }
+                }
+
+
+                .submit
+                {
+                    width: 220px;
+                }
+            }
+
+
+            .location
+            {
+                right: var(--inner_gap_l);
+                bottom: 80px;
+
+                padding-block: var(--inner_gap_s);
+                padding-inline: var(--inner_gap);
+
+
+                .icon
+                {
+                    width: 52px;
+                }
+
+
+                .city
+                {
+                    font-size: 18px;
+                }
+            }
+
+
+            .bg
+            {
+                right: 0;
+            }
+
+
+            .image
+            {
+                right: calc(var(--outside_gap) * -1);
+            }
+        }
+
+
+        .benefits
+        {
+            .item
+            {
+                padding: var(--inner_gap_s);
+            }
+        }
+    }
+
+
+
+    /*-----------
+        Steps
+    -----------*/
+    .steps
+    {
+        .data
+        {
+            width: 100%;
+        }
+
+
+        .item
+        {
+            min-height: 360px;
+
+
+            .number
+            {
+                width: 60px;
+                margin-bottom: var(--inner_gap_xs);
+
+                font-size: 28px;
+            }
+
+
+            .name
+            {
+                font-size: 20px;
+            }
+
+
+            .icon
+            {
+                height: 100px;
+            }
+        }
+
+
+        .btn
+        {
+            align-content: center;
+            align-items: center;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-between;
+
+            width: 100%;
+            min-height: 0;
+            padding-block: var(--inner_gap);
+
+
+            br
+            {
+                display: none;
+            }
+
+
+            .arr
+            {
+                width: 32px;
+            }
+
+
+            .icon
+            {
+                display: none;
+            }
+        }
+    }
+
+
+
+    /*----------------
+        Price list
+    ----------------*/
+    .price_list
+    {
+        .tabs
+        {
+            .btn
+            {
+                height: 40px;
+            }
+        }
+
+
+        .items
+        {
+            display: flex;
+            flex-direction: column;
+
+            gap: var(--inner_gap_xxs);
+        }
+
+
+        .item
+        {
+            margin-inline: 0;
+            padding-block: var(--inner_gap_s);
+
+            background: var(--bg_blue);
+
+
+            .name
+            {
+                width: 224px;
+
+
+                .arr
+                {
+                    opacity: 1;
+                }
+            }
+
+
+            .desc
+            {
+                width: calc(100% - 524px);
+            }
+
+
+            .price
+            {
+                width: 200px;
+            }
+        }
+
+
+        .bottom
+        {
+            .icon
+            {
+                width: 60px;
+            }
+
+
+            .info
+            {
+                width: calc(100% - 388px);
+            }
+
+
+            .title
+            {
+                font-size: 20px;
+            }
+
+
+            .btn
+            {
+                width: 280px;
+                height: 60px;
+                padding-inline: var(--inner_gap_l) var(--inner_gap_s);
+            }
+        }
+    }
+
+
+
+    /*--------------
+        Services
+    --------------*/
+    .services
+    {
+        .grid_row
+        {
+            display: grid;
+            overflow: auto;
+
+            width: calc(100% + var(--cont_padding_double));
+            margin-block: 0;
+            margin-inline: calc(var(--cont_padding) * -1);
+            padding-inline: var(--cont_padding);
+
+            gap: var(--inner_gap_s);
+            grid-auto-flow: column;
+            grid-auto-columns: max-content;
+            scroll-padding: 0 var(--cont_padding);
+            scroll-snap-type: x mandatory;
+            scrollbar-color: transparent transparent;
+            scrollbar-width: thin;
+
+
+            &::-webkit-scrollbar
+            {
+                display: none;
+
+                width: 0;
+                height: 0;
+
+                background-color: transparent;
+            }
+
+
+            &::-webkit-scrollbar-thumb
+            {
+                background-color: transparent;
+            }
+
+
+            & > *
+            {
+                width: 280px;
+                margin: 0;
+
+                scroll-snap-align: start;
+            }
+        }
+
+
+        .service
+        {
+            .info
+            {
+                padding-block: var(--inner_gap_l) var(--inner_gap_s);
+            }
+
+
+            .price
+            {
+                font-size: 24px;
+            }
+
+
+            .btn
+            {
+                width: 100%;
+                margin-top: var(--inner_gap_xs);
+                padding-inline: var(--inner_gap);
+
+                border-color: var(--grey_color);
+
+
+                span
+                {
+                    display: block;
+                }
+
+
+                .icon
+                {
+                    width: 24px;
+                }
+            }
+        }
+
+
+        .write_to_us
+        {
+            font-size: 22px;
+        }
+    }
+
+
+
+    /*---------
+        FAQ
+    ---------*/
+    .FAQ
+    {
+        .header
+        {
+            .write_to_us
+            {
+                font-size: 22px;
+            }
+        }
+
+
+        .accordion_item
+        {
+            .head
+            {
+                padding-block: var(--inner_gap);
+                padding-inline: var(--inner_gap_xl) var(--inner_gap);
+
+
+                .title
+                {
+                    font-size: 22px;
+                }
+            }
+
+
+            .data
+            {
+                padding-inline: var(--inner_gap_xl) var(--inner_gap);
+            }
+        }
+    }
+
+
+
+    /*------------------
+        Service head
+    ------------------*/
+    .service_head
+    {
+        .data
+        {
+            min-height: 500px;
+            padding-block: var(--block_padding_l) 120px;
+
+
+            .cont
+            {
+                gap: var(--inner_gap_l);
+            }
+
+
+            .title
+            {
+                width: 588px;
+            }
+
+
+            .desc
+            {
+                width: 532px;
+            }
+
+
+            .form
+            {
+                width: 580px;
+
+                --form_input_height: 56px;
+
+
+                .line
+                {
+                    width: calc(100% - 220px - var(--inner_gap_s));
+
+
+                    .icon
+                    {
+                        left: 4px;
+
+                        width: 48px;
+                        height: 48px;
+                    }
+                }
+
+
+                .submit
+                {
+                    width: 220px;
+                }
+            }
+
+
+            .price
+            {
+                right: var(--inner_gap_l);
+                bottom: 80px;
+
+                padding-block: var(--inner_gap_s);
+                padding-inline: var(--inner_gap);
+
+                font-size: 18px;
+            }
+        }
+
+
+        .places
+        {
+            margin-top: -100px;
+
+
+            .item
+            {
+                padding: var(--inner_gap_xs);
+            }
+        }
+    }
+
+
+
+    /*------------------
+        Service desc
+    ------------------*/
+    .service_desc
+    {
+        .text_block
+        {
+            width: calc(100% - 360px);
+        }
+
+
+        .image
+        {
+            right: 0;
+
+            width: 600px;
+            margin-right: 0;
+
+            transform: translate(33.333% , -50%);
+        }
+    }
+
+
+
+    /*---------------------
+        Service actions
+    ---------------------*/
+    .service_actions
+    {
+        .grid_row
+        {
+            display: grid;
+            overflow: auto;
+
+            width: calc(100% + var(--cont_padding_double));
+            margin-block: 0;
+            margin-inline: calc(var(--cont_padding) * -1);
+            padding-inline: var(--cont_padding);
+
+            gap: var(--inner_gap_s);
+            grid-auto-flow: column;
+            grid-auto-columns: max-content;
+            scroll-padding: 0 var(--cont_padding);
+            scroll-snap-type: x mandatory;
+            scrollbar-color: transparent transparent;
+            scrollbar-width: thin;
+
+
+            &::-webkit-scrollbar
+            {
+                display: none;
+
+                width: 0;
+                height: 0;
+
+                background-color: transparent;
+            }
+
+
+            &::-webkit-scrollbar-thumb
+            {
+                background-color: transparent;
+            }
+
+
+            & > *
+            {
+                width: 240px;
+                margin: 0;
+
+                scroll-snap-align: start;
+            }
+        }
+
+
+        .item
+        {
+            min-height: 240px;
+
+
+            .name
+            {
+                font-size: 18px;
+            }
+        }
+    }
+
+
+
+    /*----------------
+        Advantages
+    ----------------*/
+    .advantages
+    {
+        .grid_row
+        {
+            display: grid;
+            overflow: auto;
+
+            width: calc(100% + var(--cont_padding_double));
+            margin-block: 0;
+            margin-inline: calc(var(--cont_padding) * -1);
+            padding-inline: var(--cont_padding);
+
+            gap: var(--inner_gap_s);
+            grid-auto-flow: column;
+            grid-auto-columns: max-content;
+            scroll-padding: 0 var(--cont_padding);
+            scroll-snap-type: x mandatory;
+            scrollbar-color: transparent transparent;
+            scrollbar-width: thin;
+
+
+            &::-webkit-scrollbar
+            {
+                display: none;
+
+                width: 0;
+                height: 0;
+
+                background-color: transparent;
+            }
+
+
+            &::-webkit-scrollbar-thumb
+            {
+                background-color: transparent;
+            }
+
+
+            & > *
+            {
+                width: 240px;
+                margin: 0;
+
+                scroll-snap-align: start;
+            }
+
+
+            &:after,
+            &:before
+            {
+                display: none;
+            }
+        }
+
+
+        .item
+        {
+            min-height: 240px;
+
+
+            .name
+            {
+                font-size: 18px;
+            }
+
+
+            .icon
+            {
+                width: 52px;
+            }
+        }
+    }
+
+
+
+    /*---------------
+        Vacancies
+    ---------------*/
+    .vacancies
+    {
+        .accordion_item
+        {
+            .head
+            {
+                padding-block: var(--inner_gap);
+                padding-inline: var(--inner_gap_xl) var(--inner_gap);
+            }
+
+
+            .data
+            {
+                padding-inline: var(--inner_gap_xl) var(--inner_gap);
+            }
+        }
+
+
+        .vacancy_info
+        {
+            .item
+            {
+                margin-top: var(--inner_gap);
+
+                gap: var(--inner_gap_xs);
+            }
+
+
+            .salary
+            {
+                margin-top: var(--inner_gap);
+
+                gap: var(--inner_gap_xs);
+
+
+                .val
+                {
+                    span
+                    {
+                        font-size: 24px;
+                    }
+                }
+            }
+
+
+            .btn
+            {
+                height: 68px;
+                margin-top: var(--inner_gap_xs);
+                padding-inline: var(--inner_gap_xl);
+            }
+        }
+    }
+
+
+
+    /*-----------
+        Cases
+    -----------*/
+    .cases
+    {
+        .case
+        {
+            .info
+            {
+                width: 100%;
+
+
+                .name
+                {
+                    font-size: 22px;
+                }
+            }
+
+
+            .features
+            {
+                display: flex;
+                align-content: flex-start;
+                align-items: flex-start;
+                flex-wrap: wrap;
+                justify-content: space-between;
+
+                width: 100%;
+                padding-block: var(--inner_gap) 0;
+
+                border-top: 1px solid #d9d9d9;
+
+
+                .item
+                {
+                    width: calc(50% - var(--inner_gap) / 2);
+                }
+
+
+                .item + .item
+                {
+                    margin-top: 0;
+                    padding-top: 0;
+
+                    border-top: none;
+                }
+            }
+        }
+    }
+
+
+
+    /*---------------
+        Text page
+    ---------------*/
+    .text_page
+    {
+        .header
+        {
+            .image
+            {
+                margin-inline: calc(var(--cont_padding) * -1);
+
+                border-radius: 0;
+            }
+
+
+            .nav
+            {
+                display: none;
+            }
+        }
+    }
+
+
+
+    /*-------------------
+        Contacts info
+    -------------------*/
+    .contacts_info
+    {
+        .form
+        {
+            .desc
+            {
+                margin-bottom: var(--inner_gap_l);
+            }
+        }
+
+
+        .map
+        {
+            height: 450px;
+        }
+    }
+
+
+
+    /*----------------
+        About info
+    ----------------*/
+    .about_info
+    {
+        .title
+        {
+            .bg
+            {
+                width: 760px;
+                margin-top: -8px;
+                margin-left: -8px;
+            }
+        }
+
+
+        .text_block
+        {
+            width: 528px;
+
+            transform: translateX(112px);
+        }
+
+
+        .stats
+        {
+            .item
+            {
+                .val
+                {
+                    font-size: var(--font_size_title_xl);
+                }
+            }
+        }
+    }
+
+
+
+    /*------------
+        Why we
+    ------------*/
+    .why_we
+    {
+        .grid_row
+        {
+            --items_per_line: 2;
+        }
+
+
+        .item
+        {
+            .name
+            {
+                font-size: 22px;
+            }
+
+
+            .icon
+            {
+                height: 88px;
+            }
+        }
+
+
+        .bottom
+        {
+            .they
+            {
+                width: calc(50% - var(--inner_gap));
+
+
+                .result
+                {
+                    .icon
+                    {
+                        img
+                        {
+                            height: 52px;
+                        }
+                    }
+                }
+            }
+
+
+            .info
+            {
+                width: calc(50% - var(--inner_gap));
+
+
+                .logo
+                {
+                    img
+                    {
+                        height: 88px;
+                    }
+                }
+            }
+
+
+            .image
+            {
+                display: none;
+            }
+        }
+    }
+
+
+
+    /*----------------
+        Boss quote
+    ----------------*/
+    .boss_quote
+    {
+        .quote
+        {
+            width: 472px;
+            margin-left: 80px;
+
+
+            &:before
+            {
+                bottom: 60px;
+
+                width: 48px;
+                height: 68px;
+                margin-right: var(--inner_gap_xl);
+            }
+
+
+            &:after
+            {
+                top: var(--inner_gap_xs);
+
+                width: 48px;
+                height: 68px;
+            }
+        }
+
+
+        .image
+        {
+            width: 420px;
+            margin-left: var(--cont_padding_double);
+        }
+    }
+
+
+
+    /*-------------------
+        Who will work
+    -------------------*/
+    .who_will_work
+    {
+        .block_head
+        {
+            .desc
+            {
+                width: 580px;
+            }
+        }
+
+
+        .swiper
+        {
+            width: 720px;
+
+
+            .swiper-pagination
+            {
+                bottom: -24px;
+            }
+        }
+    }
+
+
+
+    /*-------------
+        Clients
+    -------------*/
+    .clients
+    {
+        .item
+        {
+            .name
+            {
+                padding-inline: 0;
+            }
+
+
+            .logo
+            {
+                height: 88px;
+            }
+        }
+    }
+
+
+
+    /*-----------
+        Certs
+    -----------*/
+    .certs
+    {
+        .swiper
+        {
+            &:not(.swiper-initialized)
+            {
+                .swiper-wrapper
+                {
+                    gap: var(768);
+                }
+
+
+                .swiper-slide
+                {
+                    width: calc(100% / var(--slidesPerView-768) - var(--spaceBetween-768));
+                }
+            }
+        }
+
+
+        .cert
+        {
+            .name
+            {
+                padding-inline: 0;
+            }
+        }
+    }
+
+
+
+    /*-------------
+        Reviews
+    -------------*/
+    .reviews
+    {
+        .head
+        {
+            gap: var(--inner_gap_l);
+
+
+            .ratings
+            {
+                .item
+                {
+                    width: 244px;
+                    padding-block: var(--inner_gap_xxs);
+                    padding-inline: var(--inner_gap_xxs) var(--inner_gap);
+
+
+                    .logo
+                    {
+                        width: 56px;
+                    }
+
+
+                    .name
+                    {
+                        font-size: 18px;
+                    }
+
+
+                    .val
+                    {
+                        font-size: 32px;
+                    }
+                }
+            }
+
+
+            .desc
+            {
+                width: 300px;
+                max-width: 100%;
+
+                font-size: 18px;
+            }
+        }
+
+
+        .swiper
+        {
+            &:not(.swiper-initialized)
+            {
+                .swiper-wrapper
+                {
+                    gap: var(--spaceBetween-768);
+                }
+
+
+                .swiper-slide
+                {
+                    width: calc(100% / var(--slidesPerView-768) - var(--spaceBetween-768));
+                }
+            }
+        }
+    }
+
+
+
+    /*--------------
+        Seo text
+    --------------*/
+    .seo_text
+    {
+        .text_block
+        {
+            width: 100%;
+        }
+    }
+
+
+
+    /*------------
+        Footer
+    ------------*/
+    footer
+    {
+        padding-block: var(--outside_gap_xs);
+
+
+        .cont
+        {
+            gap: var(--block_padding_xl);
+        }
+
+
+        .data
+        {
+            gap: var(--block_padding_xl);
+        }
+
+
+        .col
+        {
+            min-width: 182px;
+        }
+
+
+        .logo
+        {
+            img
+            {
+                width: 140px;
+                height: 194px;
+            }
+        }
+
+
+        .menu
+        {
+            min-width: 217px;
+        }
+
+
+        .sub_links
+        {
+            display: flex;
+            align-content: flex-start;
+            align-items: flex-start;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-between;
+
+            width: calc(50% - var(--block_padding_xl) / 2);
+            margin-left: 0;
+            padding-left: 0;
+
+            border-left: none;
+
+            gap: var(--block_padding_xl);
+
+
+            .section
+            {
+                width: calc(50% - var(--block_padding_xl) / 2);
+                padding-top: var(--block_padding_xl);
+
+                border-top: 1px solid rgba(255, 255, 255, .12);
+            }
+        }
+    }
+}
