@@ -150,6 +150,23 @@ document.addEventListener('DOMContentLoaded', function() {
 	})
 
 
+	$('.review .spoler_btn').click(function(e) {
+		e.preventDefault()
+
+		const review = $(this).closest('.review'),
+			sliderIndex = $(this).closest('.swiper').attr('class').match(/reviews_s(\d+)/)?.[1]
+
+		$(this).toggleClass('active')
+		review.find('.text').toggleClass('show')
+
+		let items = reviewsSliders[sliderIndex].el.querySelectorAll('.review')
+
+		items.forEach(el => el.style.height = 'auto')
+
+		setHeight(items)
+	})
+
+
 	// Cases slider
 	const casesSliders = [],
 		cases = document.querySelectorAll('.cases .swiper.main')

@@ -304,6 +304,15 @@
     -----------*/
     .steps
     {
+        .cont.row
+        {
+            &:before
+            {
+                display: none;
+            }
+        }
+
+
         .data
         {
             width: 100%;
@@ -723,6 +732,12 @@
             scroll-snap-type: x mandatory;
             scrollbar-color: transparent transparent;
             scrollbar-width: thin;
+
+
+            &:before
+            {
+                display: none;
+            }
 
 
             &::-webkit-scrollbar

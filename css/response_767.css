@@ -233,16 +233,67 @@
     ----------------*/
     .price_list
     {
+        .items
+        {
+            gap: var(--inner_gap_l);
+        }
+
+
         .item
         {
-            gap: var(--inner_gap_s);
+            padding: 0;
+
+            border-radius: 0;
+            background: none;
+
+            gap: var(--inner_gap_xs);
 
 
-            .name,
-            .desc,
+            .name
+            {
+                display: block;
+
+                width: auto;
+
+                text-decoration: underline;
+
+                text-decoration-thickness: 1px;
+
+
+                .arr
+                {
+                    display: none;
+                }
+            }
+
+
+            .desc
+            {
+                order: 3;
+
+                width: 100%;
+
+                font-size: 11px;
+                line-height: 140%;
+
+                color: rgba(33, 33, 33, .60);
+            }
+
+
             .price
             {
-                width: 100%;
+                width: auto;
+
+
+                span
+                {
+                    display: none;
+
+                    margin-right: 4px;
+
+                    opacity: 1;
+                    color: currentColor;
+                }
             }
         }
 
@@ -306,6 +357,23 @@
                 width: 100%;
             }
         }
+
+
+        .write_to_us
+        {
+            align-content: center;
+            align-items: center;
+            flex-direction: column;
+            justify-content: flex-start;
+
+            width: 100%;
+
+            font-size: 18px;
+
+            text-align: center;
+
+            gap: 4px;
+        }
     }
 
 
@@ -320,29 +388,9 @@
             margin-bottom: var(--block_padding_xl);
 
 
-            .block_head
-            {
-                .title
-                {
-                    text-align: center;
-                }
-            }
-
-
             .write_to_us
             {
-                align-content: center;
-                align-items: center;
-                flex-direction: column;
-                justify-content: flex-start;
-
-                width: 100%;
-
-                font-size: 18px;
-
-                text-align: center;
-
-                gap: 4px;
+                display: none;
             }
         }
 
@@ -365,6 +413,12 @@
             {
                 padding-inline: var(--inner_gap);
             }
+        }
+
+
+        .mob_write_to_us
+        {
+            display: flex;
         }
     }
 
