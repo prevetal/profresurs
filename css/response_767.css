@@ -1146,4 +1146,53 @@
             display: none;
         }
     }
+
+
+
+    /*-----------------------
+        PopUp - Case info
+    -----------------------*/
+    .modal.case_info
+    {
+        --modal_width: 335px;
+
+
+        .features
+        {
+            .item
+            {
+                gap: var(--inner_gap_xxs);
+
+
+                .icon
+                {
+                    width: 20px;
+
+
+                    & + *
+                    {
+                        width: calc(100% - 20px - var(--inner_gap_xxs));
+                    }
+                }
+
+
+                .label
+                {
+                    font-size: var(--font_size_s);
+                }
+
+
+                .val
+                {
+                    font-size: var(--font_size);
+                }
+            }
+        }
+
+
+        .name
+        {
+            font-size: 20px;
+        }
+    }
 }

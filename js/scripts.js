@@ -315,7 +315,6 @@ document.addEventListener('DOMContentLoaded', function() {
 				const btn = container.querySelector('.is-close-button')
 
 				if (btn) {
-					btn.classList.add('is-close-btn')
 					btn.innerHTML = '<svg><use xlink:href="images/sprite.svg#ic_close"></use></svg>'
 				}
 			},
@@ -336,6 +335,68 @@ document.addEventListener('DOMContentLoaded', function() {
 			}],
 			fancyOptions
 		)
+	})
+
+
+	// Ajax modals
+	$('[data-type=ajax]').click(function(e) {
+		e.preventDefault()
+
+		Fancybox.show([{
+			src: $(this).attr('src'),
+			type: 'ajax'
+		}], {
+			...fancyOptions,
+			on: {
+				...fancyOptions.on,
+
+				'Carousel.contentReady': (fancybox, carousel, slide) => {
+					const scrollable = slide.el.querySelector('.case_info .desc')
+
+					if (!scrollable) return
+
+					const updateFade = () => {
+						const { scrollTop, scrollHeight, clientHeight } = scrollable
+						const isBottom = scrollTop + clientHeight >= scrollHeight - 1
+
+						scrollable.classList.toggle('is-scrolled-end', isBottom)
+						scrollable.classList.toggle('has-more', !isBottom)
+					}
+
+					scrollable.addEventListener('scroll', updateFade)
+					scrollable._fadeHandler = updateFade
+
+					updateFade()
+
+
+					// Case images slider
+					const caseImages = slide.el.querySelector('.case_info .images .swiper')
+
+					if (caseImages) {
+						new Swiper(caseImages, {
+							loop: true,
+							speed: 500,
+							watchSlidesProgress: true,
+							slideActiveClass: 'active',
+							slideVisibleClass: 'visible',
+							spaceBetween: getCssVar(caseImages, '--spaceBetween'),
+							slidesPerView: getCssVar(caseImages, '--slidesPerView'),
+							lazy: true,
+							pagination: {
+								el: caseImages.querySelector('.swiper-pagination'),
+								type: 'bullets',
+								clickable: true,
+								bulletActiveClass: 'active'
+							},
+							navigation: {
+								nextEl: caseImages.querySelector('.swiper-button-next'),
+								prevEl: caseImages.querySelector('.swiper-button-prev')
+							}
+						})
+					}
+				},
+			}
+		})
 	})
 
 

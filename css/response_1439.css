@@ -1083,4 +1083,80 @@
             }
         }
     }
+
+
+
+    /*-----------------------
+        PopUp - Case info
+    -----------------------*/
+    .modal.case_info
+    {
+        --modal_width: 1200px;
+
+
+        .images
+        {
+            width: calc(100% - 464px);
+        }
+
+
+        .thumb
+        {
+            aspect-ratio: 1 / .85;
+        }
+
+
+        .data
+        {
+            width: 440px;
+            padding-block: var(--inner_gap_l);
+            padding-inline: 0;
+        }
+
+
+        .features
+        {
+            margin-bottom: var(--inner_gap_l);
+            padding-bottom: var(--inner_gap_l);
+
+            gap: var(--inner_gap_l);
+
+
+            .item
+            {
+                .icon
+                {
+                    width: 28px;
+
+
+                    & + *
+                    {
+                        width: calc(100% - 28px - var(--inner_gap_s));
+                    }
+                }
+
+
+                .val
+                {
+                    font-size: 18px;
+                }
+            }
+        }
+
+
+        .name
+        {
+            font-size: 26px;
+        }
+
+
+        .desc
+        {
+            max-height: 400px;
+            margin-top: var(--inner_gap_l);
+            padding-right: var(--inner_gap_l);
+
+            font-size: var(--font_size_s);
+        }
+    }
 }

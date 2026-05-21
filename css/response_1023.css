@@ -958,4 +958,41 @@
             }
         }
     }
+
+
+
+    /*-----------------------
+        PopUp - Case info
+    -----------------------*/
+    .modal.case_info
+    {
+        --modal_width: 720px;
+
+
+        .images
+        {
+            width: 100%;
+            margin-bottom: var(--inner_gap);
+        }
+
+
+        .thumb
+        {
+            aspect-ratio: 3 / 2;
+        }
+
+
+        .data
+        {
+            width: 100%;
+            padding-block: 0 var(--inner_gap_xs);
+            padding-inline: var(--inner_gap_xs);
+        }
+
+
+        .name
+        {
+            font-size: 22px;
+        }
+    }
 }

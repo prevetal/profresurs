@@ -243,6 +243,9 @@ img.cover
     --f-close-button-bg: transparent;
     --f-close-button-hover-bg: transparent;
     --f-close-button-active-bg: transparent;
+    --f-html-bg: transparent;
+    --f-html-padding: 0;
+    --f-html-color: var(--dark_color);
 }
 
 
@@ -3136,6 +3139,8 @@ header
                 font-size: 28px;
                 font-weight: 500;
                 line-height: 125%;
+
+                cursor: pointer;
             }
 
 
@@ -6638,5 +6643,226 @@ footer
     .form
     {
         margin-top: var(--inner_gap_xxl);
+    }
+}
+
+
+
+/*-----------------------
+    PopUp - Case info
+-----------------------*/
+.modal.case_info
+{
+    display: flex;
+    align-content: flex-start;
+    align-items: flex-start;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+    padding: var(--inner_gap_xxs);
+
+    --modal_width: 1340px;
+
+
+    .images
+    {
+        width: calc(100% - 548px);
+
+
+        .swiper
+        {
+            border-radius: var(--border_radius_s);
+
+            --spaceBetween: 0;
+            --slidesPerView: 1;
+
+
+            &:not(.swiper-initialized)
+            {
+                .swiper-wrapper
+                {
+                    gap: var(--spaceBetween);
+                }
+            }
+
+
+            .thumb
+            {
+                border-radius: 0;
+            }
+        }
+    }
+
+
+    .thumb
+    {
+        display: block;
+
+        border-radius: var(--border_radius_s);
+        background: #d9d9d9;
+
+        aspect-ratio: 1 / .953;
+
+
+        img
+        {
+            min-height: 240px;
+        }
+    }
+
+
+    .data
+    {
+        display: flex;
+        flex-direction: column;
+
+        width: 508px;
+        max-width: 100%;
+        padding-block: 40px;
+        padding-inline: 0 32px;
+    }
+
+
+    .features
+    {
+        display: flex;
+        align-content: flex-start;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+
+        margin-bottom: 40px;
+        padding-bottom: 40px;
+
+        border-bottom: 1px solid #d9d9d9;
+
+        gap: 40px;
+
+
+        .item
+        {
+            display: flex;
+            align-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: space-between;
+
+            gap: var(--inner_gap_s);
+
+
+            .icon
+            {
+                display: flex;
+                align-content: center;
+                align-items: center;
+                flex-wrap: wrap;
+                justify-content: center;
+
+                width: 40px;
+
+                aspect-ratio: 1 / 1;
+
+
+                img
+                {
+                    display: block;
+
+                    width: 100%;
+
+                    aspect-ratio: 1 / 1;
+                }
+
+
+                & + *
+                {
+                    display: flex;
+                    flex-direction: column;
+
+                    width: calc(100% - 40px - var(--inner_gap_s));
+
+                    gap: 5px;
+                }
+            }
+
+
+            .label
+            {
+                line-height: 150%;
+
+                color: rgba(33, 33, 33, .50);
+            }
+
+
+            .val
+            {
+                font-size: 22px;
+                font-weight: 600;
+                line-height: 125%;
+            }
+        }
+    }
+
+
+    .name
+    {
+        font-size: 28px;
+        font-weight: 500;
+        line-height: 125%;
+    }
+
+
+    .desc
+    {
+        position: relative;
+
+        overflow-x: hidden;
+        overflow-y: auto;
+
+        max-height: 432px;
+        margin-top: 28px;
+        padding-right: 40px;
+
+        color: rgba(33, 33, 33, .72);
+
+        overscroll-behavior-y: contain;
+        --custom_scroll_width: 4px;
+        --custom_scroll_height: 4px;
+        --custom_scroll_border_radius: var(--border_radius_xs);
+
+
+        &::-webkit-scrollbar
+        {
+            width: var(--custom_scroll_width);
+            height: var(--custom_scroll_height);
+
+            border-radius: var(--custom_scroll_border_radius);
+            background-color: #eee;
+        }
+
+
+        &::-webkit-scrollbar-thumb
+        {
+            border-radius: var(--custom_scroll_border_radius);
+            background-color: var(--primary_color);
+        }
+
+
+        &.has-more:after
+        {
+            position: sticky;
+            right: 0;
+            bottom: -2px;
+            left: 0;
+
+            display: block;
+
+            height: 60px;
+
+            content: '';
+            pointer-events: none;
+
+            background: linear-gradient(to bottom, transparent, #fff);
+        }
     }
 }
