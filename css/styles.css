@@ -228,9 +228,7 @@ img.cover
 --------------*/
 .fancybox__container
 {
-    background: var(--light_color);
-
-    --fancybox-backdrop-bg: var(--light_color);
+    --fancybox-backdrop-bg: rgba(0, 0, 0, 0.24);
     --f-close-button-width: 62px;
     --f-close-button-height: 62px;
     --f-close-border-radius: 50%;
@@ -240,9 +238,9 @@ img.cover
     --f-close-button-svg-height: 30px;
     --f-close-button-svg-stroke-width: 0;
     --f-button-border: 1px solid var(--grey_color);
-    --f-close-button-bg: transparent;
-    --f-close-button-hover-bg: transparent;
-    --f-close-button-active-bg: transparent;
+    --f-close-button-bg: var(--light_color);
+    --f-close-button-hover-bg: var(--light_color);
+    --f-close-button-active-bg: var(--light_color);
     --f-html-bg: transparent;
     --f-html-padding: 0;
     --f-html-color: var(--dark_color);
