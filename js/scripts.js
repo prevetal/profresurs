@@ -348,9 +348,16 @@ document.addEventListener('DOMContentLoaded', function() {
 		}], {
 			...fancyOptions,
 			on: {
-				...fancyOptions.on,
-
 				'Carousel.contentReady': (fancybox, carousel, slide) => {
+					const container = fancybox.getContainer()
+
+					const btn = container.querySelector('.is-close-button')
+
+					if (btn) {
+						btn.innerHTML = '<svg><use xlink:href="images/sprite.svg#ic_close"></use></svg>'
+					}
+
+
 					const scrollable = slide.el.querySelector('.case_info .desc')
 
 					if (!scrollable) return
