@@ -314,12 +314,11 @@ img.cover
         align-items: center;
         flex-wrap: wrap;
         justify-content: space-between;
+        gap: var(--inner_gap);
 
         padding-block: var(--block_padding);
 
         cursor: pointer;
-
-        gap: var(--inner_gap);
 
 
         .title
@@ -547,12 +546,11 @@ header
         align-items: center;
         flex-wrap: wrap;
         justify-content: flex-start;
+        gap: var(--block_padding);
 
         padding-block: var(--inner_gap_xs) var(--inner_gap_s);
 
         border-bottom: 1px solid var(--grey_color);
-
-        gap: var(--block_padding);
     }
 
 
@@ -563,10 +561,9 @@ header
         align-items: center;
         flex-wrap: wrap;
         justify-content: flex-start;
+        gap: var(--inner_gap_l);
 
         padding-block: var(--inner_gap);
-
-        gap: var(--inner_gap_l);
     }
 
 
@@ -577,12 +574,11 @@ header
         align-items: center;
         flex-wrap: wrap;
         justify-content: flex-start;
+        gap: var(--block_padding);
 
         padding-block: var(--inner_gap) var(--inner_gap_xs);
 
         border-top: 1px solid var(--grey_color);
-
-        gap: var(--block_padding);
     }
 
 
@@ -593,11 +589,10 @@ header
         align-items: center;
         flex-wrap: wrap;
         justify-content: flex-start;
+        gap: var(--inner_gap_xxs);
 
         font-size: var(--font_size_s);
         line-height: 145%;
-
-        gap: var(--inner_gap_xxs);
 
 
         .icon
@@ -620,7 +615,6 @@ header
         align-items: flex-start;
         flex-wrap: wrap;
         justify-content: flex-start;
-
         gap: var(--inner_gap_l);
 
 
@@ -636,6 +630,7 @@ header
                 align-items: center;
                 flex-wrap: wrap;
                 justify-content: center;
+                gap: 6px;
 
                 font-size: var(--font_size_s);
                 line-height: 145%;
@@ -644,8 +639,6 @@ header
                 text-decoration: none;
 
                 color: currentColor;
-
-                gap: 6px;
 
 
                 .arr
@@ -667,11 +660,114 @@ header
             }
 
 
-            &:hover
+            @media (hover: hover) and (pointer: fine)
             {
-                a
+                &:hover
+                {
+                    & > a
+                    {
+                        color: var(--primary_color);
+                    }
+
+
+                    .sub
+                    {
+                        display: flex;
+
+                        opacity: 1;
+
+
+                        @starting-style
+                        {
+                            opacity: 0;
+                        }
+                    }
+                }
+            }
+        }
+
+
+        .sub
+        {
+            position: absolute;
+            top: 100%;
+            left: 0;
+
+            display: none;
+            flex-direction: column;
+            gap: var(--inner_gap_xs);
+
+            min-width: 196px;
+            margin-top: var(--inner_gap_xs);
+            padding: var(--inner_gap_s);
+
+            font-size: var(--font_size_s);
+            line-height: 145%;
+
+            z-index: 5;
+            transition: opacity .2s linear, display .2s allow-discrete;
+
+            opacity: 0;
+            border: 1px solid rgba(0, 0, 0, .12);
+            border-radius: var(--border_radius_xs);
+            background: var(--light_color);
+            box-shadow: -4px 6px 8px 0 rgba(0, 0, 0, .10);
+
+
+            &:before
+            {
+                position: absolute;
+                bottom: 100%;
+                left: -1px;
+
+                display: block;
+
+                width: calc(100% + 2px);
+                height: var(--inner_gap_xs);
+                margin-bottom: 1px;
+
+                content: '';
+            }
+
+
+            &.show
+            {
+                display: flex;
+
+                opacity: 1;
+
+
+                @starting-style
+                {
+                    opacity: 0;
+                }
+            }
+
+
+            a
+            {
+                display: block;
+
+                transition: .2s linear;
+                text-decoration: none;
+
+                color: currentColor;
+
+                text-decoration-color: transparent;
+                text-decoration-line: underline;
+                text-decoration-style: solid;
+                text-decoration-skip-ink: auto;
+                text-decoration-thickness: 7.5%;
+                text-underline-offset: 17%;
+                text-underline-position: from-font;
+
+
+                &:hover,
+                &.active
                 {
                     color: var(--primary_color);
+
+                    text-decoration-color: var(--primary_color);
                 }
             }
         }
@@ -685,6 +781,7 @@ header
         align-items: center;
         flex-wrap: wrap;
         justify-content: flex-start;
+        gap: var(--inner_gap_xxs);
 
         margin-left: auto;
 
@@ -692,8 +789,6 @@ header
         line-height: 145%;
 
         transition: color .2s linear;
-
-        gap: var(--inner_gap_xxs);
 
 
         .icon
@@ -854,10 +949,9 @@ header
         align-items: center;
         flex-wrap: wrap;
         justify-content: flex-start;
+        gap: var(--inner_gap_s);
 
         margin-left: auto;
-
-        gap: var(--inner_gap_s);
 
 
         .phone
@@ -883,7 +977,6 @@ header
             align-items: center;
             flex-wrap: wrap;
             justify-content: flex-start;
-
             gap: 10px;
 
 
@@ -949,7 +1042,6 @@ header
         align-items: center;
         flex-wrap: wrap;
         justify-content: space-between;
-
         gap: var(--inner_gap_s);
     }
 
@@ -977,7 +1069,6 @@ header
     {
         display: flex;
         flex-direction: column;
-
         gap: var(--inner_gap_xs);
 
 
@@ -997,11 +1088,10 @@ header
             align-items: center;
             flex-wrap: wrap;
             justify-content: flex-start;
+            gap: var(--inner_gap_xxs);
 
             font-size: var(--font_size_s);
             line-height: 145%;
-
-            gap: var(--inner_gap_xxs);
 
 
             .icon
@@ -1173,34 +1263,37 @@ header
     {
         display: flex;
         flex-direction: column;
+        gap: var(--inner_gap);
 
         margin-bottom: var(--inner_gap_l);
         padding-bottom: var(--inner_gap_l);
 
         border-bottom: 1px solid #d9d9d9;
 
-        gap: var(--inner_gap);
-
 
         .item
         {
-            a
+            &.relative
+            {
+                position: relative;
+            }
+
+
+            & > a
             {
                 display: flex;
                 align-content: center;
                 align-items: center;
                 flex-wrap: wrap;
                 justify-content: flex-start;
+                gap: 6px;
 
                 font-size: var(--font_size_l);
                 line-height: 145%;
 
-                transition: color .2s linear;
                 text-decoration: none;
 
                 color: currentColor;
-
-                gap: 6px;
 
 
                 .arr
@@ -1227,6 +1320,90 @@ header
                 &.active
                 {
                     color: var(--primary_color);
+                }
+            }
+        }
+
+
+        .sub_local
+        {
+            position: absolute;
+            top: 100%;
+            left: 0;
+
+            display: none;
+            flex-direction: column;
+            gap: var(--inner_gap_s);
+
+            min-width: 230px;
+            margin-top: var(--inner_gap_s);
+            padding: var(--inner_gap);
+
+            font-size: var(--font_size_l);
+            line-height: 145%;
+
+            z-index: 5;
+            transition: opacity .2s linear, display .2s allow-discrete;
+
+            opacity: 0;
+            border: 1px solid rgba(0, 0, 0, .12);
+            border-radius: var(--border_radius_xs);
+            background: var(--light_color);
+            box-shadow: -4px 6px 8px 0 rgba(0, 0, 0, .10);
+
+
+            &:before
+            {
+                position: absolute;
+                bottom: 100%;
+                left: -1px;
+
+                display: block;
+
+                width: calc(100% + 2px);
+                height: var(--inner_gap_s);
+                margin-bottom: 1px;
+
+                content: '';
+            }
+
+
+            &.show
+            {
+                display: flex;
+
+                opacity: 1;
+
+
+                @starting-style
+                {
+                    opacity: 0;
+                }
+            }
+
+
+            a
+            {
+                display: block;
+
+                text-decoration: none;
+
+                color: currentColor;
+
+                text-decoration-color: transparent;
+                text-decoration-line: underline;
+                text-decoration-style: solid;
+                text-decoration-skip-ink: auto;
+                text-decoration-thickness: 7.5%;
+                text-underline-offset: 17%;
+                text-underline-position: from-font;
+
+
+                &.active
+                {
+                    color: var(--primary_color);
+
+                    text-decoration-color: var(--primary_color);
                 }
             }
         }
@@ -1263,6 +1440,7 @@ header
                 align-items: center;
                 flex-wrap: wrap;
                 justify-content: flex-start;
+                gap: var(--inner_gap_xs);
 
                 margin-bottom: var(--inner_gap_l);
 
@@ -1270,8 +1448,6 @@ header
                 line-height: 145%;
 
                 text-align: left;
-
-                gap: var(--inner_gap_xs);
 
 
                 .arr
@@ -1297,8 +1473,24 @@ header
             {
                 display: flex;
                 flex-direction: column;
-
                 gap: var(--inner_gap);
+
+
+                a
+                {
+                    font-size: var(--font_size_l);
+                    line-height: 145%;
+
+                    text-decoration: none;
+
+                    color: currentColor;
+
+
+                    &.active
+                    {
+                        color: var(--primary_color);
+                    }
+                }
             }
         }
     }
@@ -1308,10 +1500,9 @@ header
     {
         display: flex;
         flex-direction: column;
+        gap: var(--inner_gap_xxs);
 
         margin-top: auto;
-
-        gap: var(--inner_gap_xxs);
 
 
         .phone
@@ -1337,7 +1528,6 @@ header
             align-items: center;
             flex-wrap: wrap;
             justify-content: flex-start;
-
             gap: var(--inner_gap_s);
 
 
@@ -1357,7 +1547,6 @@ header
                 align-items: center;
                 flex-wrap: wrap;
                 justify-content: flex-start;
-
                 gap: var(--inner_gap_xs);
 
 
@@ -1449,7 +1638,6 @@ header
     {
         display: flex;
         flex-direction: column;
-
         gap: var(--block_padding);
     }
 
@@ -1462,7 +1650,6 @@ header
         align-items: center;
         flex-wrap: wrap;
         justify-content: flex-start;
-
         gap: var(--inner_gap_xl);
 
 
@@ -1524,10 +1711,9 @@ header
 {
     display: flex;
     flex-direction: column;
+    gap: var(--inner_gap);
 
     margin-bottom: var(--block_head_offset);
-
-    gap: var(--inner_gap);
 
 
     &.l_m
@@ -1833,6 +2019,7 @@ header
         align-items: center;
         flex-wrap: wrap;
         justify-content: space-between;
+        gap: var(--inner_gap);
 
         width: 100%;
         height: 80px;
@@ -1846,8 +2033,6 @@ header
         border: 1px solid var(--grey_color);
         border-radius: var(--border_radius_max);
         background: var(--primary_color);
-
-        gap: var(--inner_gap);
 
 
         .icon
@@ -2015,7 +2200,6 @@ header
     {
         display: flex;
         flex-direction: column;
-
         gap: var(--inner_gap_s);
 
 
@@ -2065,10 +2249,9 @@ header
     {
         display: flex;
         flex-direction: column;
+        gap: var(--inner_gap_s);
 
         counter-reset: li;
-
-        gap: var(--inner_gap_s);
 
 
         & > li
@@ -2135,7 +2318,6 @@ header
         align-items: flex-start;
         flex-wrap: wrap;
         justify-content: space-between;
-
         gap: var(--inner_gap_s);
 
 
@@ -2252,10 +2434,9 @@ header
 
             display: flex;
             flex-direction: column;
+            gap: var(--inner_gap_xxl);
 
             z-index: 3;
-
-            gap: var(--inner_gap_xxl);
         }
 
 
@@ -2287,12 +2468,12 @@ header
             align-items: flex-start;
             flex-wrap: wrap;
             justify-content: space-between;
+            gap: var(--inner_gap_s);
 
             width: 644px;
             max-width: 100%;
             margin-top: var(--inner_gap_xxs);
 
-            gap: var(--inner_gap_s);
             --form_border_color: var(--grey_color);
             --form_border_color_focus: var(--light_color);
             --form_border_radius: var(--border_radius_max);
@@ -2383,14 +2564,13 @@ header
                 align-items: center;
                 flex-wrap: wrap;
                 justify-content: flex-start;
+                gap: var(--inner_gap_xxs);
 
                 width: 100%;
                 padding-left: 43px;
 
                 font-size: var(--font_size_s);
                 line-height: 140%;
-
-                gap: var(--inner_gap_xxs);
 
 
                 .icon
@@ -2416,6 +2596,7 @@ header
             align-items: flex-start;
             flex-wrap: wrap;
             justify-content: flex-start;
+            gap: var(--inner_gap);
 
             padding-block: var(--inner_gap_xl);
             padding-inline: var(--inner_gap_xxl);
@@ -2426,7 +2607,6 @@ header
             border-radius: var(--border_radius_l);
             background: rgba(255, 255, 255, .18);
 
-            gap: var(--inner_gap);
                     backdrop-filter: blur(13.5px);
             -webkit-backdrop-filter: blur(13.5px);
 
@@ -2461,7 +2641,6 @@ header
                 {
                     display: flex;
                     flex-direction: column;
-
                     gap: 2px;
                 }
             }
@@ -2548,6 +2727,7 @@ header
         {
             display: flex;
             flex-direction: column;
+            gap: var(--inner_gap);
 
             min-height: 181px;
             padding: var(--inner_gap);
@@ -2559,8 +2739,6 @@ header
             border: 1px solid var(--grey_color);
             border-radius: var(--border_radius_s);
             background: var(--light_color);
-
-            gap: var(--inner_gap);
 
 
             .name
@@ -2617,7 +2795,6 @@ header
         align-items: flex-end;
         flex-wrap: wrap;
         justify-content: space-between;
-
         gap: var(--cont_padding_double);
 
 
@@ -2676,6 +2853,7 @@ header
         display: flex;
         overflow: hidden;
         flex-direction: column;
+        gap: var(--inner_gap_s);
 
         min-height: 470px;
         padding: var(--inner_gap_l);
@@ -2683,8 +2861,6 @@ header
         border: 1px solid var(--grey_color);
         border-radius: var(--border_radius);
         background: var(--light_color);
-
-        gap: var(--inner_gap_s);
 
 
         .number
@@ -2826,10 +3002,9 @@ header
     {
         display: flex;
         flex-direction: column;
+        gap: var(--block_padding_l);
 
         margin-bottom: var(--outside_gap_s);
-
-        gap: var(--block_padding_l);
 
 
         .title
@@ -2873,14 +3048,13 @@ header
             align-items: center;
             flex-wrap: wrap;
             justify-content: center;
+            gap: var(--inner_gap);
 
             padding: var(--inner_gap_xl);
 
             border: 1px solid rgba(15, 128, 221, .18);
             border-radius: var(--border_radius_xs);
             background: var(--bg_blue);
-
-            gap: var(--inner_gap);
 
 
             .label
@@ -2964,10 +3138,9 @@ header
         {
             display: flex;
             flex-direction: column;
+            gap: var(--block_padding);
 
             margin-bottom: var(--block_padding_l);
-
-            gap: var(--block_padding);
         }
 
 
@@ -2988,7 +3161,6 @@ header
             align-items: flex-start;
             flex-wrap: wrap;
             justify-content: flex-start;
-
             gap: var(--inner_gap_xs);
 
 
@@ -3152,10 +3324,9 @@ header
             align-items: flex-start;
             flex-wrap: wrap;
             justify-content: space-between;
+            gap: var(--block_padding);
 
             padding: var(--inner_gap_xxl);
-
-            gap: var(--block_padding);
         }
 
 
@@ -3163,10 +3334,9 @@ header
         {
             display: flex;
             flex-direction: column;
+            gap: var(--inner_gap_l);
 
             width: calc(100% - 218px - var(--block_padding));
-
-            gap: var(--inner_gap_l);
 
 
             .name
@@ -3202,7 +3372,6 @@ header
                 align-items: center;
                 flex-wrap: wrap;
                 justify-content: space-between;
-
                 gap: var(--inner_gap_s);
 
 
@@ -3233,10 +3402,9 @@ header
                     {
                         display: flex;
                         flex-direction: column;
+                        gap: 5px;
 
                         width: calc(100% - 40px - var(--inner_gap_s));
-
-                        gap: 5px;
                     }
                 }
 
@@ -3311,7 +3479,6 @@ header
     {
         display: flex;
         flex-direction: column;
-
         gap: var(--inner_gap);
     }
 
@@ -3362,7 +3529,6 @@ header
     {
         display: flex;
         flex-direction: column;
-
         gap: var(--inner_gap_xs);
 
 
@@ -3394,10 +3560,9 @@ header
         {
             display: flex;
             flex-direction: column;
+            gap: var(--inner_gap_l);
 
             margin-top: var(--inner_gap_xxl);
-
-            gap: var(--inner_gap_l);
 
 
             .label
@@ -3421,10 +3586,9 @@ header
         {
             display: flex;
             flex-direction: column;
+            gap: var(--inner_gap_l);
 
             margin-top: var(--inner_gap_xxl);
-
-            gap: var(--inner_gap_l);
 
 
             .label
@@ -3463,6 +3627,7 @@ header
             align-items: center;
             flex-wrap: wrap;
             justify-content: space-between;
+            gap: var(--inner_gap);
 
             width: 100%;
             height: 80px;
@@ -3477,8 +3642,6 @@ header
             border: 1px solid var(--grey_color);
             border-radius: var(--border_radius_max);
             background: var(--primary_color);
-
-            gap: var(--inner_gap);
 
 
             .icon
@@ -3512,7 +3675,6 @@ header
     {
         display: flex;
         flex-direction: column;
-
         gap: var(--block_padding);
 
 
@@ -3520,14 +3682,13 @@ header
         {
             display: flex;
             flex-direction: column;
+            gap: var(--inner_gap_xxs);
 
             padding: var(--block_padding);
 
             border: 1px solid var(--grey_color);
             border-radius: var(--border_radius_l);
             background: var(--light_color);
-
-            gap: var(--inner_gap_xxs);
 
 
             .phone
@@ -3553,7 +3714,6 @@ header
                 align-items: center;
                 flex-wrap: wrap;
                 justify-content: flex-start;
-
                 gap: var(--inner_gap_s);
 
 
@@ -3573,7 +3733,6 @@ header
                     align-items: center;
                     flex-wrap: wrap;
                     justify-content: flex-start;
-
                     gap: var(--inner_gap_xs);
 
 
@@ -3721,6 +3880,7 @@ header
             align-items: center;
             flex-wrap: nowrap;
             justify-content: space-between;
+            gap: var(--inner_gap);
 
             padding: var(--inner_gap_s);
 
@@ -3728,8 +3888,6 @@ header
             line-height: 140%;
 
             border-block: 1px solid var(--grey_color);
-
-            gap: var(--inner_gap);
 
 
             .val
@@ -3884,7 +4042,6 @@ header
     {
         display: flex;
         flex-direction: column;
-
         gap: var(--block_padding);
     }
 
@@ -4002,7 +4159,6 @@ header
         {
             display: flex;
             flex-direction: column;
-
             gap: var(--inner_gap_xxs);
 
 
@@ -4104,6 +4260,7 @@ header
 
         display: flex;
         flex-direction: column;
+        gap: var(--inner_gap_l);
 
         padding-block: var(--inner_gap_xxl) var(--block_padding);
         padding-inline: var(--inner_gap_l);
@@ -4113,8 +4270,6 @@ header
         border: 1px solid var(--grey_color);
         border-radius: var(--border_radius);
         background: var(--light_color);
-
-        gap: var(--inner_gap_l);
 
 
         .name
@@ -4218,13 +4373,12 @@ header
         {
             display: flex;
             flex-direction: column;
+            gap: var(--inner_gap);
 
             width: 488px;
             max-width: 100%;
 
             color: var(--light_color);
-
-            gap: var(--inner_gap);
 
 
             .title
@@ -4240,11 +4394,10 @@ header
             {
                 display: flex;
                 flex-direction: column;
+                gap: var(--inner_gap);
 
                 font-size: var(--font_size_title_s);
                 line-height: 125%;
-
-                gap: var(--inner_gap);
             }
 
 
@@ -4255,13 +4408,12 @@ header
                 align-items: center;
                 flex-wrap: wrap;
                 justify-content: flex-start;
+                gap: var(--inner_gap_l);
 
                 margin-top: var(--block_padding);
 
                 font-size: var(--font_size_l);
                 line-height: 155%;
-
-                gap: var(--inner_gap_l);
 
 
                 .icon
@@ -4284,6 +4436,7 @@ header
         {
             display: flex;
             flex-direction: column;
+            gap: var(--inner_gap_l);
 
             width: 654px;
             max-width: 100%;
@@ -4293,8 +4446,6 @@ header
             border: 1px solid var(--grey_color);
             border-radius: var(--border_radius);
             background: var(--light_color);
-
-            gap: var(--inner_gap_l);
 
 
             .title
@@ -4396,12 +4547,11 @@ header
 
         display: flex;
         flex-direction: column;
+        gap: var(--inner_gap_xxl);
 
         width: 640px;
         max-width: 100%;
         margin-left: 200px;
-
-        gap: var(--inner_gap_xxl);
 
 
         &:before
@@ -4616,6 +4766,7 @@ header
     {
         display: flex;
         flex-direction: column;
+        gap: var(--inner_gap_xs);
 
         font-size: var(--font_size_s);
         line-height: 130%;
@@ -4623,8 +4774,6 @@ header
         text-align: center;
 
         color: rgba(39, 39, 39, .90);
-
-        gap: var(--inner_gap_xs);
 
 
         .logo
@@ -4756,13 +4905,12 @@ header
     {
         display: flex;
         flex-direction: column;
+        gap: var(--inner_gap_xs);
 
         text-align: center;
         text-decoration: none;
 
         color: currentColor;
-
-        gap: var(--inner_gap_xs);
 
 
         .image
@@ -4847,7 +4995,6 @@ header
         align-items: center;
         flex-wrap: wrap;
         justify-content: flex-start;
-
         gap: var(--block_padding);
 
 
@@ -4858,7 +5005,6 @@ header
             align-items: center;
             flex-wrap: wrap;
             justify-content: flex-start;
-
             gap: var(--inner_gap);
 
 
@@ -4869,6 +5015,7 @@ header
                 align-items: center;
                 flex-wrap: wrap;
                 justify-content: flex-start;
+                gap: var(--inner_gap_xl);
 
                 width: 308px;
                 max-width: 100%;
@@ -4877,8 +5024,6 @@ header
 
                 border: 1px solid var(--grey_color);
                 border-radius: var(--border_radius_max);
-
-                gap: var(--inner_gap_xl);
 
 
                 .logo
@@ -4995,14 +5140,13 @@ header
     {
         display: flex;
         flex-direction: column;
+        gap: var(--inner_gap_s);
 
         padding: var(--inner_gap);
 
         border: 1px solid var(--grey_color);
         border-radius: var(--border_radius_s);
         background: var(--light_color);
-
-        gap: var(--inner_gap_s);
 
 
         .top
@@ -5012,12 +5156,11 @@ header
             align-items: flex-start;
             flex-wrap: wrap;
             justify-content: space-between;
+            gap: var(--inner_gap_s);
 
             padding-bottom: var(--inner_gap_s);
 
             border-bottom: 1px solid var(--grey_color);
-
-            gap: var(--inner_gap_s);
 
 
             .logo
@@ -5033,12 +5176,11 @@ header
                 {
                     display: flex;
                     flex-direction: column;
+                    gap: 4px;
 
                     width: calc(100% - 58px - var(--inner_gap_s));
 
                     color: var(--dark_color2);
-
-                    gap: 4px;
                 }
             }
 
@@ -5152,10 +5294,9 @@ header
         align-items: stretch;
         flex-wrap: wrap;
         justify-content: flex-start;
+        gap: var(--inner_gap);
 
         margin-bottom: var(--block_padding);
-
-        gap: var(--inner_gap);
 
 
         .btn
@@ -5191,6 +5332,7 @@ header
         align-items: center;
         flex-wrap: wrap;
         justify-content: space-between;
+        gap: 50px;
 
         margin-inline: calc(var(--inner_gap) * -1);
         padding-block: var(--inner_gap);
@@ -5206,8 +5348,6 @@ header
         color: currentColor;
         border-radius: var(--border_radius_xs);
 
-        gap: 50px;
-
 
         .name
         {
@@ -5216,11 +5356,10 @@ header
             align-items: center;
             flex-wrap: wrap;
             justify-content: flex-start;
+            gap: var(--inner_gap_xxs);
 
             width: 280px;
             max-width: 100%;
-
-            gap: var(--inner_gap_xxs);
 
 
             span
@@ -5314,6 +5453,7 @@ header
         align-items: center;
         flex-wrap: wrap;
         justify-content: space-between;
+        gap: var(--inner_gap_l);
 
         margin-top: 50px;
         padding-block: var(--inner_gap_l);
@@ -5322,8 +5462,6 @@ header
         border: 1px solid rgba(15, 128, 221, .18);
         border-radius: var(--border_radius);
         background: var(--bg_blue);
-
-        gap: var(--inner_gap_l);
 
 
         .icon
@@ -5358,10 +5496,9 @@ header
         {
             display: flex;
             flex-direction: column;
+            gap: var(--inner_gap_xxs);
 
             width: calc(100% - 464px);
-
-            gap: var(--inner_gap_xxs);
         }
 
 
@@ -5387,6 +5524,7 @@ header
             align-items: center;
             flex-wrap: wrap;
             justify-content: space-between;
+            gap: var(--inner_gap);
 
             width: 338px;
             max-width: 100%;
@@ -5401,8 +5539,6 @@ header
             border: 1px solid var(--grey_color);
             border-radius: var(--border_radius_max);
             background: var(--primary_color);
-
-            gap: var(--inner_gap);
 
 
             .arr
@@ -5537,11 +5673,10 @@ header
             display: flex;
             flex: 1 0 auto;
             flex-direction: column;
+            gap: var(--inner_gap_xs);
 
             padding-block: var(--inner_gap_l);
             padding-inline: var(--inner_gap);
-
-            gap: var(--inner_gap_xs);
         }
 
 
@@ -5655,6 +5790,7 @@ header
         align-items: center;
         flex-wrap: wrap;
         justify-content: flex-end;
+        gap: var(--inner_gap);
 
         margin-top: var(--block_padding);
 
@@ -5664,8 +5800,6 @@ header
         text-align: right;
 
         color: rgba(39, 39, 39, .62);
-
-        gap: var(--inner_gap);
 
 
         .btn
@@ -5696,10 +5830,9 @@ header
         align-items: flex-end;
         flex-wrap: wrap;
         justify-content: space-between;
+        gap: var(--inner_gap);
 
         margin-bottom: var(--block_head_offset);
-
-        gap: var(--inner_gap);
 
 
         .block_head
@@ -5715,6 +5848,7 @@ header
             align-items: center;
             flex-wrap: wrap;
             justify-content: flex-end;
+            gap: var(--inner_gap);
 
             font-size: 32px;
             line-height: 130%;
@@ -5722,8 +5856,6 @@ header
             text-align: right;
 
             color: rgba(39, 39, 39, .62);
-
-            gap: var(--inner_gap);
 
 
             .btn
@@ -5753,7 +5885,6 @@ header
     {
         display: flex;
         flex-direction: column;
-
         gap: var(--inner_gap);
     }
 
@@ -5796,6 +5927,7 @@ header
         align-items: center;
         flex-direction: column;
         justify-content: flex-start;
+        gap: 4px;
 
         width: 100%;
         margin-top: var(--inner_gap_l);
@@ -5806,8 +5938,6 @@ header
         text-align: center;
 
         color: rgba(39, 39, 39, .62);
-
-        gap: 4px;
 
 
         .btn
@@ -5851,10 +5981,9 @@ header
 
             display: flex;
             flex-direction: column;
+            gap: var(--inner_gap_xxl);
 
             z-index: 3;
-
-            gap: var(--inner_gap_xxl);
         }
 
 
@@ -5886,12 +6015,12 @@ header
             align-items: flex-start;
             flex-wrap: wrap;
             justify-content: space-between;
+            gap: var(--inner_gap_s);
 
             width: 644px;
             max-width: 100%;
             margin-top: var(--inner_gap_xxs);
 
-            gap: var(--inner_gap_s);
             --form_border_color: var(--grey_color);
             --form_border_color_focus: var(--light_color);
             --form_border_radius: var(--border_radius_max);
@@ -5987,6 +6116,7 @@ header
             align-items: flex-end;
             flex-wrap: nowrap;
             justify-content: flex-start;
+            gap: var(--inner_gap);
 
             padding: var(--block_padding);
 
@@ -6000,8 +6130,6 @@ header
             color: var(--light_color);
             border-radius: var(--border_radius_s);
             background: linear-gradient(90deg, #0f80dd 0%, #0c559e 100%);
-
-            gap: var(--inner_gap);
 
 
             .val
@@ -6073,6 +6201,7 @@ header
         {
             display: flex;
             flex-direction: column;
+            gap: var(--inner_gap);
 
             min-height: 181px;
             padding: var(--inner_gap);
@@ -6084,8 +6213,6 @@ header
             border: 1px solid var(--grey_color);
             border-radius: var(--border_radius_s);
             background: var(--light_color);
-
-            gap: var(--inner_gap);
 
 
             .name
@@ -6223,6 +6350,7 @@ header
 
         display: flex;
         flex-direction: column;
+        gap: var(--inner_gap_s);
 
         min-height: 310px;
         padding-block: var(--inner_gap_xl);
@@ -6233,8 +6361,6 @@ header
         border: 1px solid var(--grey_color);
         border-radius: var(--border_radius);
         background: var(--light_color);
-
-        gap: var(--inner_gap_s);
 
 
         .name
@@ -6353,6 +6479,7 @@ header
 
         display: flex;
         flex-direction: column;
+        gap: var(--inner_gap_s);
 
         min-height: 310px;
         padding-block: var(--inner_gap_xl);
@@ -6363,8 +6490,6 @@ header
         border: 1px solid var(--grey_color);
         border-radius: var(--border_radius);
         background: var(--light_color);
-
-        gap: var(--inner_gap_s);
 
 
         .name
@@ -6434,7 +6559,6 @@ footer
         align-items: flex-start;
         flex-wrap: wrap;
         justify-content: space-between;
-
         gap: var(--block_padding);
     }
 
@@ -6446,10 +6570,9 @@ footer
         align-items: stretch;
         flex-wrap: wrap;
         justify-content: flex-start;
+        gap: var(--block_padding);
 
         margin-right: auto;
-
-        gap: var(--block_padding);
     }
 
 
@@ -6457,7 +6580,6 @@ footer
     {
         display: flex;
         flex-direction: column;
-
         gap: var(--block_padding);
     }
 
@@ -6493,6 +6615,7 @@ footer
             align-items: center;
             flex-wrap: wrap;
             justify-content: flex-start;
+            gap: 4px;
 
             width: fit-content;
             padding-block: var(--inner_gap_xs);
@@ -6507,8 +6630,6 @@ footer
             color: var(--light_color);
             border-radius: 10px;
             background: rgba(255, 255, 255, .10);
-
-            gap: 4px;
 
 
             span
@@ -6545,7 +6666,6 @@ footer
     {
         display: flex;
         flex-direction: column;
-
         gap: var(--inner_gap_xxs);
 
 
@@ -6572,7 +6692,6 @@ footer
             align-items: center;
             flex-wrap: wrap;
             justify-content: flex-start;
-
             gap: var(--inner_gap_s);
 
 
@@ -6590,7 +6709,6 @@ footer
                 align-items: center;
                 flex-wrap: wrap;
                 justify-content: flex-start;
-
                 gap: var(--inner_gap_xs);
 
 
@@ -6660,6 +6778,7 @@ footer
         {
             display: flex;
             flex-direction: column;
+            gap: var(--inner_gap_s);
 
             margin-top: auto;
             padding-top: var(--inner_gap_l);
@@ -6668,8 +6787,6 @@ footer
             line-height: 145%;
 
             color: rgba(255, 255, 255, .60);
-
-            gap: var(--inner_gap_s);
 
 
             a
@@ -6696,7 +6813,6 @@ footer
     {
         display: flex;
         flex-direction: column;
-
         gap: var(--inner_gap_l);
 
 
@@ -6707,6 +6823,7 @@ footer
             align-items: center;
             flex-wrap: wrap;
             justify-content: flex-start;
+            gap: var(--inner_gap_xs);
 
             width: fit-content;
 
@@ -6716,8 +6833,6 @@ footer
             text-decoration: none;
 
             color: currentColor;
-
-            gap: var(--inner_gap_xs);
 
 
             .icon
@@ -6736,19 +6851,17 @@ footer
     {
         display: flex;
         flex-direction: column;
+        gap: var(--inner_gap_xxl);
 
         padding-left: var(--block_padding);
 
         border-left: 1px solid rgba(255, 255, 255, .12);
-
-        gap: var(--inner_gap_xxl);
 
 
         .section
         {
             display: flex;
             flex-direction: column;
-
             gap: var(--inner_gap_s);
         }
 
@@ -6766,7 +6879,6 @@ footer
         {
             display: flex;
             flex-direction: column;
-
             gap: var(--inner_gap_xs);
 
 
@@ -6916,13 +7028,12 @@ footer
         align-items: flex-start;
         flex-wrap: wrap;
         justify-content: flex-start;
+        gap: 40px;
 
         margin-bottom: 40px;
         padding-bottom: 40px;
 
         border-bottom: 1px solid #d9d9d9;
-
-        gap: 40px;
 
 
         .item
@@ -6932,7 +7043,6 @@ footer
             align-items: center;
             flex-wrap: wrap;
             justify-content: space-between;
-
             gap: var(--inner_gap_s);
 
 
@@ -6963,10 +7073,9 @@ footer
                 {
                     display: flex;
                     flex-direction: column;
+                    gap: 5px;
 
                     width: calc(100% - 40px - var(--inner_gap_s));
-
-                    gap: 5px;
                 }
             }
 

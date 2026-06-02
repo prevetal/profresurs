@@ -451,7 +451,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 		const parent = $(this).closest('.item')
 
-		parent.find('.sub').addClass('show')
+		parent.find('.sub, .sub_local').addClass('show')
 	})
 
 
@@ -595,6 +595,30 @@ document.addEventListener('DOMContentLoaded', function() {
 		activeTabContent.addClass('active')
 
 		$('html, body').stop().animate({ scrollTop: $activeTabContent.offset().top }, 1000)
+	}
+
+
+	if (is_touch_device()) {
+		// Submenu on the touch screen
+		$('header .menu .item > a.sub_link').click(function (e) {
+			e.preventDefault()
+
+			const dropdown = $(this).next(),
+				isOpen = dropdown.hasClass('show')
+
+			$('header .menu .sub').removeClass('show')
+
+			if (!isOpen) {
+				dropdown.addClass('show')
+			}
+		})
+
+		// Close the submenu when clicking outside it
+		document.addEventListener('click', e => {
+			if ($(e.target).closest('.menu').length === 0) {
+				$('header .menu .sub').removeClass('show')
+			}
+		})
 	}
 })
 
